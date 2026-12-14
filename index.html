@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10131c">
+  <title>QG Assistant V4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="qg-panel">
+    <header class="header">
+      <div>
+        <h2>QG Assistant <span>V4</span></h2>
+        <p>Qorgon.io yordamchisi</p>
+      </div>
+      <div id="status" class="status">OFFLINE</div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h3>Yordamchi holati</h3>
+        <p id="message">Tizim ishga tushishga tayyor.</p>
+        <button id="startBtn">Yordamchini ishga tushirish</button>
+      </section>
+
+      <section class="card">
+        <h3>O'yin ma'lumotlari</h3>
+        <div class="info">
+          <span>Sahifa</span>
+          <strong id="pageInfo">Tekshirilmagan</strong>
+        </div>
+        <div class="info">
+          <span>Yordamchi</span>
+          <strong id="assistantInfo">Kutilmoqda</strong>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Faoliyat jurnali</h3>
+        <div id="logs">Tizim tayyor...</div>
+      </section>
+    </main>
+
+    <footer>QG Assistant V4 • Mobile Edition</footer>
+  </div>
+
+  <script src="assistant.js"></script>
+</body>
+</html>
